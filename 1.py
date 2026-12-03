@@ -1,4 +1,4 @@
-name = "Awais"
+name = "New"
 print(name)
 print("Hello, World!")
-print(This is my first Day in python learning)
+print("This is my first Day in python learning.")
