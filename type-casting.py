@@ -20,3 +20,4 @@ number_1 = str(input("Enter a number: "))
 number_2 = str(input("Enter number 2 : "))
 print(int(number_1))
 print(int(number_2))
+# is used to change one data type into another 
