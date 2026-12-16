@@ -22,4 +22,4 @@ name2 = "Awais Afzal"
 age = 21 
 
 print(f"My name is {name2} and Age is {age}")
-
+#Looking best format for strings output conjunctions
