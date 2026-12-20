@@ -19,3 +19,8 @@ def greeting(name):
       return name
 result = greeting("Harry")
 print(str(result))
+
+def practice(x,y):
+    return x + y 
+z  = practice(5,6)
+print("z is : " , z)
