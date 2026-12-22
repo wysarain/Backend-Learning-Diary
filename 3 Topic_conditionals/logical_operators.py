@@ -19,3 +19,5 @@
 # Example: (not "A" == "A") = False
 
 print((6*3 >= 18) and (9+9 <= 36/2))
+
+#logical operationsss
