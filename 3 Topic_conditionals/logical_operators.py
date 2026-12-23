@@ -17,7 +17,4 @@
 # Inverts the Boolean result of the statement immediately following it. So, if a statement evaluates to True, and we put the not operator in front of it, it would become False. 
 
 # Example: (not "A" == "A") = False
-
-print((6*3 >= 18) and (9+9 <= 36/2))
-
-#logical operationsss
+# print((6*3 >= 18) and (9+9 <= 36/2))
