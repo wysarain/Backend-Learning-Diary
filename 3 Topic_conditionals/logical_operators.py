@@ -23,3 +23,8 @@ a = 20
 if (a > 21 ):
       print("false")
 
+
+name = "awais"
+name2 = "awais"
+if name == name2  :
+    print("Name match")
