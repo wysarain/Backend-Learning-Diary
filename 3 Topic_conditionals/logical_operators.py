@@ -17,13 +17,9 @@
 # Inverts the Boolean result of the statement immediately following it. So, if a statement evaluates to True, and we put the not operator in front of it, it would become False. 
 
 # Example: (not "A" == "A") = False
-<<<<<<< HEAD
 # print((6*3 >= 18) and (9+9 <= 36/2))
-=======
-
 print((6*3 >= 18) and (9+9 <= 36/2))
-
 a = 20 
 if (a > 21 ):
-  print("false")
->>>>>>> 3bb5247 (conditionlss)
+      print("false")
+
