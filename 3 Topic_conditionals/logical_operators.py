@@ -24,9 +24,9 @@ if (a > 21 ):
       print("false")
 
 
-name = "awais"
-name2 = "awais"
-if name == name2  :
+new1 = "awais"
+new2= "awais"
+if new1 == new2  :
     print("Name match")
 
 print(10>1)
@@ -44,3 +44,12 @@ print(not 42 == "Answer")
 
 print(25 > 50 or 1 != 2)
 #True
+
+def strings2(name , name2):
+       if (name == name2): 
+           return "matched"
+       
+
+name = "new"
+name2 = "new2"
+print("is the name and name2 are same : " , strings2(name,name2))
