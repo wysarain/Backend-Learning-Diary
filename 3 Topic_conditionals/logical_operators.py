@@ -28,3 +28,19 @@ name = "awais"
 name2 = "awais"
 if name == name2  :
     print("Name match")
+
+print(10>1)
+#True
+print("cat" == "dog")
+#False
+print (1 != 2)
+#True
+
+print("Yellow" > "Cyan" and "Brown" > "Magenta")
+#False
+
+print(not 42 == "Answer")
+#True
+
+print(25 > 50 or 1 != 2)
+#True
