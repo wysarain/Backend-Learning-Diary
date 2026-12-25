@@ -57,4 +57,39 @@ def replace_domain(email, old_domain, new_domain):
     return new_email
   return email
 
+animals = "lions tigers and bears"
+animals.index("g")
+
+animals = "lions tigers and bears"
+animals.index("bears")
+
+animals = "lions tigers and bears"
+"horses" in animals
+
+"Mountains".upper()
+"Mountains".lower()
+
+answer = "YES"
+if answer.lower() == "yes":
+  print("User said yes")
+
+" yes ".strip()
+
+" yes ".strip()
+" yes ".lstrip()
+" yes ".rstrip()
+
+"The number of times e occurs in this string is 4".count("e")
+
+"Forest".endswith("rest")
+
+"Forest".isnumeric()
+"12345".isnumeric()
+
+int("12345") + int("54321")
+
+" ".join(["This", "is", "a", "phrase", "joined", "by", "spaces"])
+"...".join(["This", "is", "a", "phrase", "joined", "by", "triple", "dots"])
+
+"This is another example".split()
 
